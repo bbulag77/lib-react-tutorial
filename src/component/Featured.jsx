@@ -5,6 +5,7 @@ import { books } from '../data.js';
 
 const Featured = () => {
   return (
+    
      <section className="features">
       <div className="container">
         <div className="row">

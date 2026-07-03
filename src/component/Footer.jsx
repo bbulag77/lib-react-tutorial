@@ -3,6 +3,7 @@ import Logo from '../assets/Library.svg';
 
 const Footer = () => {
   return (
+    
     <footer>
       <div className="container">
         <div className="row row__column">

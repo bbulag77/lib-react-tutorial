@@ -4,6 +4,7 @@ import Highlight from "../component/UI/Highlight.jsx";
 
 const Highlights = () => {
   return (
+    
     <section id = "highlights">
       <div className = "container">
         <div className = "row">

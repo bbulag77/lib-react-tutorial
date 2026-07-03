@@ -6,6 +6,7 @@ import { FontAwesomeIcon } from '@fortawesome/react-fontawesome';
 
 const Book = ({book}) => {
   return (
+    
     <div className="book">
       <a href="">
         <figure className="book__img--wrapper">

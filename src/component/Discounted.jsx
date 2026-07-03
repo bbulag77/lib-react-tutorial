@@ -4,6 +4,7 @@ import Book from './UI/Book'
 
 const Discounted = () => {
   return (
+    
     <section id="recent">
       <div className="container">
         <div className="row">

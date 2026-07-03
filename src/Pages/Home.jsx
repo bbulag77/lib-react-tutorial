@@ -5,7 +5,6 @@ import Featured from '../component/Featured';
 import Discounted from '../component/Discounted';
 import Explore from '../component/Explore';
 
-
 const Home = () => {
   return (
     <>
