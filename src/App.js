@@ -1,24 +1,24 @@
-import logo from './logo.svg';
+ 
 import './App.css';
+import Nav from './component/Nav';
+import Footer from './component/Footer';
+import { BrowserRouter as Router, Routes, Route} from 'react-router-dom';
+import Home from './Pages/Home';
+import Books from './Pages/Books';
 
 function App() {
   return (
-    <div className="App">
-      <header className="App-header">
-        <img src={logo} className="App-logo" alt="logo" />
-        <p>
-          Edit <code>src/App.js</code> and save to reload.
-        </p>
-        <a
-          className="App-link"
-          href="https://reactjs.org"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Learn React
-        </a>
-      </header>
-    </div>
+    <Router>
+      <div className="App">
+       <Nav />
+       <Routes>
+        <Route path="../Home" element={<Home />} />
+        <Route path="/Books" element={<Books />} />
+       </Routes>
+       <Footer />
+      </div>
+    </Router>
+    
   );
 }
 
